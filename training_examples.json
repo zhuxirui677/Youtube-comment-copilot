@@ -1,0 +1,145 @@
+{
+  "passive_aggressive_examples": [
+    {
+      "id": 28,
+      "comment": "i have a pretty big physics problem that has perplexed me my whole life the closest supermarket from where i live is 500 meters roughly and it takes me 12 minutes to walk there and back at a walking speed of 5 kph 3 mph the problem is it has taken my father 18 years to make this trip and i want to know how this strange phenomenon has occurred",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "消极但非直接攻击",
+      "confidence": "Medium"
+    },
+    {
+      "id": 36,
+      "comment": "why should we choose between gold standard or bitcoin standard i want to have it all at once gold bitcoin silver if we are squeezed in one standard the risk to be gamed is infinite high",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "消极但非直接攻击",
+      "confidence": "Medium"
+    },
+    {
+      "id": 38,
+      "comment": "ah bbby yes thank you i threw in a little bit of money and ended up tripling it thank you i am too wimpy to go big but i am happy with the small win never throw a large sum into something this volatile",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "先褒后贬，可能暗含批评",
+      "confidence": "Medium"
+    },
+    {
+      "id": 55,
+      "comment": "ndtv presenters should research schemes all over the world before debating with ptr sirwhich are called peoples welfare schemes not freebies my son gets free education in the uk schools though we are expats including mealsuk government does not call it freebiesthe media should question the bank loan waiversgiven to corporatesnot peoples welfare schemes of course ndtv will not debate since they are also funded by corporatesthe anchor tries to talk about television distribution by dmk it was a huge reform to uplift people from lowincome strata and brought changesmaybe anchor when she was young did not watch tv from neighbors window who are richthere are numerous positivesduring covid the tn state education ministry ran special channels for the students for online classes on the subjects in schoolsand poor children who did not have smartphone benefitted and the only drawback from this television freebie was people saw nonstop news channels like ndtv and believed india against corruption movement and the circusand voted out congress and dmkin 2014",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "对重复内容表达不满",
+      "confidence": "Medium"
+    },
+    {
+      "id": 58,
+      "comment": "hey ive been a really big fan of your channel for a long time now keep up the great work but if possible and not to cause too much of an inconvenience would it be cool if you added cst timezones as well i know i could just convert the times online but i would feel a lot better and more confident about the absolute schedule if you were the one who also inputted a central timezone schedule again im not trying to cause any inconvenience only if youre cool with it thanks i really love your content definitely one of the best nintendo intel providers i can rely on and watch almost daily",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "先褒后贬，可能暗含批评",
+      "confidence": "Medium"
+    },
+    {
+      "id": 69,
+      "comment": "it completely blows my mind that we can build all of this much less make it the microscopic size we do",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "消极但非直接攻击",
+      "confidence": "Medium"
+    },
+    {
+      "id": 74,
+      "comment": "the most fearsome predator of the sea sharks the orca literally torturing other animals for fun am i a joke to you",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "消极但非直接攻击",
+      "confidence": "Medium"
+    },
+    {
+      "id": 76,
+      "comment": "so a bonsai could theoretically become a normal huge tree when planted elsewhere but the question is is a tree “happier” when it grows way bigger or is the tree happy when it’s small too the obvious answer is no the tree doesn’t care another answer would be “we have no way of knowing” people like to assign emotions to things but a lot of the time those emotions are just selfreflection people assign the wrong emotions to animals too even though we know animals can feel emotion people still misunderstand them and describe them incorrectly this happens all the time so even when we find out trees can experience emotion and some evidence already suggests this we would probably still force our own perspective onto them like we do now what we do know for a fact is that plants do what they do with the conditions they are given are they “satisfied” being the tree that they are i don’t think trees know this concept i think people shouldn’t anthromorphise their idea of “succes and satisfaction” onto plants in fact people already project their ideas of success onto other people and animals who don’t need it the trees definitely don’t need it either",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "对重复内容表达不满",
+      "confidence": "Medium"
+    },
+    {
+      "id": 85,
+      "comment": "it still amazes me that in a country where even the most charming of cussing is beeped away to not shock sensitive souls all of this public deceit dangerous rethoric and violence promotion is tolerated put on display and broadcasted enthusiastically",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "对重复内容表达不满",
+      "confidence": "Medium"
+    },
+    {
+      "id": 91,
+      "comment": "the answer could had been yes or no listening to his talking points tell you he’s a hypocrite",
+      "category": "Passive-Aggressive",
+      "action": "Reply (De-escalate)",
+      "reasoning": "消极但非直接攻击",
+      "confidence": "Medium"
+    }
+  ],
+  "hostile_examples": [
+    {
+      "id": 12,
+      "comment": "as jr said he is not dumb money i have been a fan for a long time and remember united when they werent winning i think the fans wanting to oust the glaziers have a feeling of entitlement winning and losing are cyclical that is something that needs to be accepted",
+      "category": "Hostile",
+      "action": "Hide",
+      "reasoning": "包含直接攻击性语言",
+      "confidence": "High"
+    },
+    {
+      "id": 63,
+      "comment": "im rated 18002000 in puzzlestacticsand only 12001300 in games i always am getting caught in terrible positions and find myself blundering often andor in terrible positions you are pumping out some solid content my man  this video hit home for me and im hopeful after some opening study i can begin to correct my mistakes and find myself in better positions thank u  great vid",
+      "category": "Hostile",
+      "action": "Hide",
+      "reasoning": "包含直接攻击性语言",
+      "confidence": "High"
+    }
+  ],
+  "positive_examples": [
+    {
+      "id": 5,
+      "comment": "excellent resource sir can you please explain all the sub fields in ai ml dl like nlp computer vision etc any other major part that i dont know even in software engineering we have specialized paths for different types of engineers like for web development frontend technologies are same html css js for backend one may choose a programming language php node js aspnet and a database again for mobile developers they may choose android ios or cross platform react native flutter with database knowledge apis basic knowledge on how web works my question is in software engineering one may become a very good software engineer even he only concentrates on web or mobile dev can an ai ml engineer pick his career in his filed of specialization like only nlp engineer knows very less about computer vision or computer vision engineer knows very less about nlp",
+      "category": "Positive",
+      "action": "Reply or Ignore",
+      "reasoning": "包含明确的正面表达",
+      "confidence": "High"
+    },
+    {
+      "id": 7,
+      "comment": "finally a good explanation that doesnt hide confusion behind jargon thanks",
+      "category": "Positive",
+      "action": "Reply or Ignore",
+      "reasoning": "包含明确的正面表达",
+      "confidence": "High"
+    },
+    {
+      "id": 14,
+      "comment": "hermosa elección babes18kissxuno de los mejores conciertos  2222 senada hermoso 2222 megan hotter 2222 hopi sweeter 2222 yoongi butter 2222 amor momentos 2222 alfiora preety 2222 alana awesome 2222 joonie cooler 2222 son unos de los mejores conciertos no puede ir pero de tan solo verlos desde pantalla se que estuvo sorprendente zifn  1555 son unos de los mejores conciertos ",
+      "category": "Positive",
+      "action": "Reply or Ignore",
+      "reasoning": "包含明确的正面表达",
+      "confidence": "High"
+    },
+    {
+      "id": 17,
+      "comment": "i just wanted to say your videos have gotten me through half of my chem class so far the only test i did bad on was the one where i had to memorize polyatomic ions just couldnt remember them all i sincerely appreciate you putting your knowledge on this youtube channel i found you back a few months ago when i first started my class because i was so frustrated and went to youtube and i happened to find you i dont understand why teachers dont explain things the way you do you show us every step while other teachers skip steps and go way too fast it makes me feel better about myself because i failed chem class in high school but have to take it in college to become a nurse youre beyond helpful and are impacting students in so many ways ill keep using as many of your videos as i can as i make my way through my chem class youre amazing",
+      "category": "Positive",
+      "action": "Reply or Ignore",
+      "reasoning": "包含明确的正面表达",
+      "confidence": "High"
+    },
+    {
+      "id": 19,
+      "comment": "as a millenial i cant help feeling like we were the experiemental group with university somehow how much could colleges charge and get away with how far can they upsell this idea of helping people get better jobs by going in debt for the rest of their lives its ridiculous that celebrating paying off student loans is even a thing in the first place now that the next gen has seen the effects they are only taking logical next steps to ensure their own security universities is just way too expensiveon top of that theres cost of housing and food and transportation if it were more affordable i truly believe more kids absolutely would go but if someone in that position asked me for advice i would always advise them to at least complete community college and 2 year degrees or certification programs at the very least in a practical field many include internships that have great potential to lead to decent jobs",
+      "category": "Positive",
+      "action": "Reply or Ignore",
+      "reasoning": "正面评价",
+      "confidence": "High"
+    }
+  ],
+  "neutral_examples": []
+}

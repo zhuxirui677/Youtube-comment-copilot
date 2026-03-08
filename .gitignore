@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Large/binary files (optional - uncomment if needed)
+# *.pdf
+# *.docx
+# *.xlsx
